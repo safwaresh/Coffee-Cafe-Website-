@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "poppins", sans-serif;
+  background-color: plum;
+}
+
+nav {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 25px 7%;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 10;
+}
+
+.logo {
+  color: white;
+  font-family: "playfair Display", serif;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #d49a63;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+}
+
+.nav-links a:hover {
+  color: #d49a63;
+}
+
+.order-btn {
+  background: #a96735;
+  color: white;
+  padding: 11px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.order-btn:hover {
+  background: white;
+  color: #d49a63;
+}
+
+/* HERO SECTION */
+
+.hero {
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  padding: 100px 7%;
+  background-image:
+    linear-gradient(rgba(25, 13, 8, 0.65), rgba(25, 13, 8, 0.65)),
+    url("bg img.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  color: white;
+  max-width: 700px;
+  font-size: large;
+}
+
+.small-text {
+  color: #d9a066;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-family: "playfair Display", serif;
+  font-size: clamp(45px, 7vw, 78px);
+  line-break: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #d9a066;
+}
+
+.hero p {
+  color: #eee;
+  max-width: 550px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 14px 25px;
+  background: #a96735;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.primary {
+  background: #a96735;
+  color: white;
+}
+
+.secondary {
+  border: 1px solid white;
+  color: white;
+}
+
+.secondary:hover {
+  background: white;
+  color: #2b1b14;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .nav-links {
+    display: none;
+  }
+}
+.logo {
+  font-size: 23px;
+}
+/* .hero {
+  text-align: center;
+  justify-content: center;
+} */
+/* .hero p {
+  margin-left: auto;
+  margin-right: auto;
+} */
